@@ -72,7 +72,7 @@ export default function BasicLayout({
       <Head>
         <meta charSet="UTF-8" />
         <meta name="viewport" content="width=device-width" />
-        <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="icon" type="image/x-icon" href="/my-favicon.ico" />
         <title>{title}</title>
         <meta name="description" content={description} />
         <meta name="robots" content="index, follow" />
