@@ -1,7 +1,7 @@
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
+    "title": "Khushpreet Kaur - Front-End Designer & Developer",
+    "description": "Front-end designer and developer in Edmonton, Canada, building responsive, accessible websites. I wireframe in Figma and build with HTML, CSS, and JavaScript.",
     "footer": {
       "year": "2026",
       "prefix": "Built on",
@@ -11,85 +11,81 @@
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
-    "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
+    "personName": "Khushpreet Kaur",
+    "jobTitle": "Front-End Designer & Developer",
+    "worksFor": "Student at Northern Alberta Institute of Technology (NAIT)",
+    "location": "Edmonton, Alberta, Canada",
+    "countryCode": "CA",
+    "nationality": "India",
+    "publisherName": "Khushpreet Kaur",
     "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
+      "https://github.com/Khush724",
+      "https://www.linkedin.com/in/khushpreet-kaur-525618347"
     ]
   },
   "intro": {
     "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
+    "name": "Khushpreet Kaur",
+    "summary": "a front-end designer and developer who builds responsive, accessible websites and designs the interface behind them",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/Khush724"
       },
       {
         "ariaLabel": "linkedin profile",
         "screenReaderLabel": "Linkedin Profile",
         "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "url": "https://www.linkedin.com/in/khushpreet-kaur-525618347"
       }
     ],
     "supportLink": {
-      "url": "https://ko-fi.com/M4M71O34X",
+      "url": "https://ko-fi.com/khushpreetkaur",
       "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
       "imageAlt": "Buy Me a Coffee at ko-fi.com"
     },
     "image": {
-      "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+      "src": "/avatar.webp",
+      "alt": "memoji of khushpreet kaur"
     }
   },
   "about": {
     "title": "About me",
-    "intro": "Hi, I'm Gianmarco, a front-end software developer from Italy.",
-    "toolsIntro": "My primary tools of choice includes:",
+    "intro": "Hi, I'm Khush, a front-end designer and developer from Edmonton, Alberta.",
+    "toolsIntro": "My primary tools of choice include:",
     "tools": [
+      "HTML",
+      "CSS",
+      "Bootstrap",
       "JavaScript",
-      "React",
-      "Solidjs",
-      "Astro",
-      "Svelte",
-      "Nodejs"
+      "React (learning)",
+      "PHP",
+      "WordPress",
+      "Figma"
     ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, animation and 3D modelling and traveling. An unusual hobby of mine is collecting vintage passports, they're interesting pieces of history to me.",
-    "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
+    "passion": "I've always loved coding because it felt natural to me, and I love bringing ideas to life. I aim to help budding one-person businesses build affordable, professional websites and a strong online presence, and I wireframe the design and develop it myself.",
+    "approach": "I write semantic markup, debug methodically, and work well in teams. I'm a Web Design & Development student at NAIT, graduating this December, and I'm currently learning React, SCSS, and WordPress."
   },
   "contacts": {
     "title": "Let's start working together!",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
+    "email": "khpreetkr@gmail.com",
+    "location": "Edmonton, AB, Canada",
     "socialsTitle": "Socials",
     "socialLinks": [
       {
         "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "url": "https://www.linkedin.com/in/khushpreet-kaur-525618347"
       },
       {
         "label": "Github",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/Khush724"
       },
       {
         "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
+        "url": "https://discord.gg/WYnWZSZvQ"
       }
     ]
   },
@@ -101,7 +97,7 @@
     "title": "Now",
     "helpLabel": "what's that ?",
     "helpUrl": "https://sive.rs/nowff",
-    "status": "Currently working fulltime"
+    "status": "Currently working part-time"
   },
   "sections": {
     "schoolAssignment": {
