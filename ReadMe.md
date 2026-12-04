@@ -1,6 +1,6 @@
 # Theory 2
 
-> Student Name: **KHUSHPREET KAUR**
+> Student Name: **KHUSHPREET KAUR | Khush724**
 
 ![Website Screenshot](./docs/images/screenshot.png)
 
